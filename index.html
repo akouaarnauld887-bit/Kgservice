@@ -1,1 +1,31 @@
-<h1>Mon site</h1>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KG SERVICE MANAGER</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- React & ReactDOM -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <!-- Babel pour traduire le JSX dans le navigateur -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script type="text/babel">
+    // 1. Remplace la ligne "import React, { useState, ... } from 'react';" par :
+    const { useState, useEffect, useMemo, useRef } = React;
+
+    // 2. Colle ici tout le contenu de KGServiceManager.jsx (en retirant les lignes "import ..." tout en haut)
+    // Attention : si le code utilise des icônes (lucide-react), il faudra soit les remplacer, soit utiliser un build Vite.
+
+    // 3. À la toute fin, ajoute cette ligne pour afficher l'application :
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<KGServiceManager />); // (ou le nom exact du composant principal exporté)
+  </script>
+</body>
+</html>
+
